@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@utility no-scrollbar {
+    @apply [scrollbar-width:none] [&::-webkit-scrollbar]:hidden;
+}
+
+@theme {
+    --color-primary-color: #ea2a33;
+    --font-sans: 'Poppins', sans-serif;
+    --font-bodoni: 'Bodoni Moda', serif;
+    --font-teko: "Teko", "Bodoni Moda", sans-serif;
+}
